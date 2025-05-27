@@ -29,8 +29,6 @@ Q.Probability that people will catch flu after being vaccinated is about 18%. If
 Ans. 
 ![image](https://github.com/user-attachments/assets/d1b25935-933f-4c28-a843-14882ee4a160)
 ![image](https://github.com/user-attachments/assets/2306aa68-adfe-48bd-b9b2-27c95aac9479)
-
-
 Question. A book publishing company has determined historically its books have 1.5 errors per 100 pages of print. What is the probability of having zero (0) errors in 100 pages.
 Ans.
 ![image](https://github.com/user-attachments/assets/7c53f8e3-ecb2-4a22-a652-da3d967697ea)
