@@ -20,6 +20,7 @@
 ![image](https://github.com/user-attachments/assets/59d0c34a-89ff-4cbe-9d0b-67a6f77fdb6d)
 ![image](https://github.com/user-attachments/assets/d8c336eb-9ac1-4fee-a666-6c52fe05ede4)
 ![image](https://github.com/user-attachments/assets/7d1d9337-7d95-4c74-b0f3-b67c487a73ab)
+![image](https://github.com/user-attachments/assets/e279ed64-59f0-4510-b3c8-a95a4c40affe)
 
 Q.Probability that people will catch flu after being vaccinated is about 18%. If 20 people who were vaccinated against the flu are relatively selected, find the probability that the number of people go catch the flu will be.  
 1.exactly five 
@@ -27,5 +28,18 @@ Q.Probability that people will catch flu after being vaccinated is about 18%. If
 3.greater than 5.  
 Ans. 
 ![image](https://github.com/user-attachments/assets/d1b25935-933f-4c28-a843-14882ee4a160)
+![image](https://github.com/user-attachments/assets/2306aa68-adfe-48bd-b9b2-27c95aac9479)
 
 
+Question. A book publishing company has determined historically its books have 1.5 errors per 100 pages of print. What is the probability of having zero (0) errors in 100 pages.
+Ans.
+![image](https://github.com/user-attachments/assets/7c53f8e3-ecb2-4a22-a652-da3d967697ea)
+![image](https://github.com/user-attachments/assets/b18b7cc7-ace1-4439-844b-1b4289cc1b99)
+![image](https://github.com/user-attachments/assets/cef2e139-6bde-42cc-a02c-f4a3b5254aa6)
+![image](https://github.com/user-attachments/assets/a561b8e7-00a6-4d7d-ada3-65f8d55fc011)
+![image](https://github.com/user-attachments/assets/22c4e843-ec71-4f03-8ddc-bb5ef3812e10)
+![image](https://github.com/user-attachments/assets/7670e4ee-c09a-4ef9-b3ac-4b2ffe4e2bab)
+![image](https://github.com/user-attachments/assets/49d85b2d-0790-40b4-b5b9-fab4fdf506e9)
+![image](https://github.com/user-attachments/assets/4a7cf9df-5c5d-4dd1-9d6c-158a8f4aa949)
+![image](https://github.com/user-attachments/assets/1178af81-ac8f-4bdb-b077-914e2ebc0906)
+![image](https://github.com/user-attachments/assets/d909b400-85b5-4c4c-ac90-19055b7f8b6e)
